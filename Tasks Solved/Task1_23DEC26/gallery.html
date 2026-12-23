@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - DevTech IT Solution</title>
+</head>
+<body>
+
+    <header>
+        <h1>Gallery</h1>
+        <p>Images and learning resources</p>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="internship.html">Internship</a> |
+            <a href="registration.html">Registration</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Images</h2>
+
+            <figure>
+                <picture>
+                    <source srcset="../../assets/images.jpeg" type="image/jpeg">
+                    <img src="../../assets/images.jpeg" alt="DevTech learning image" width="300">
+                </picture>
+                <figcaption>Learning and development</figcaption>
+            </figure>
+
+            <figure>
+                <img src="../../assets/images.jpeg" alt="Training image" width="300">
+                <figcaption>Technical training</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Video</h2>
+
+            <video width="400" controls>
+                <source src="/assets/media/internship-video.mp4" type="video/mp4">
+                <track src="/assets/media/subtitles.vtt" kind="subtitles" srclang="en" label="English">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <section>
+            <h2>Audio</h2>
+
+            <audio controls>
+                <source src="/assets/media/training-audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <section>
+            <h2>Website Preview</h2>
+
+            <iframe src="https://devtechitsolution.in/" width="400" height="250" title="DevTech Website"></iframe>
+        </section>
+
+        <section>
+            <h2>Other Media Tags</h2>
+
+            <embed src="/assets/media/internship-video.mp4" type="video/mp4" width="300" height="200">
+
+            <object data="/assets/media/internship-video.mp4" type="video/mp4" width="300" height="200">
+                Video cannot be displayed.
+            </object>
+        </section>
+
+        <section>
+            <h2>Image Map</h2>
+
+            <img src="../../assets/images.jpeg" alt="Learning image map" usemap="#learningmap" width="300">
+
+            <map name="learningmap">
+                <area shape="rect" coords="0,0,300,200" href="internship.html" alt="Internship page">
+            </map>
+        </section>
+
+        <section>
+            <h2>Assignment PDF</h2>
+            <p>
+                <a href="../../Tasks%20pdfs/Task1_23DEC2026.pdf" target="_blank">
+                    View Assignment PDF
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevTech IT Solution</p>
+    </footer>
+
+</body>
+</html>

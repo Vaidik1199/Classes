@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - DevTech IT Solution</title>
+</head>
+<body>
+
+    <header>
+        <h1>Internship Registration</h1>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="internship.html">Internship</a> |
+            <a href="student-dashboard.html">Dashboard</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Student Details</h2>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </p>
+
+                    <p>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age" min="16" max="60">
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone">
+                    </p>
+
+                    <p>
+                        <label for="website">Portfolio URL:</label>
+                        <input type="url" id="website" name="website">
+                    </p>
+
+                    <p>
+                        <label for="search">Search Domain:</label>
+                        <input type="search" id="search" name="search">
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob">
+                    </p>
+
+                    <p>
+                        <label for="time">Preferred Time:</label>
+                        <input type="time" id="time" name="time">
+                    </p>
+
+                    <p>
+                        <label for="meeting">Meeting Date and Time:</label>
+                        <input type="datetime-local" id="meeting" name="meeting">
+                    </p>
+
+                    <p>
+                        <label for="month">Joining Month:</label>
+                        <input type="month" id="month" name="month">
+                    </p>
+
+                    <p>
+                        <label for="week">Preferred Week:</label>
+                        <input type="week" id="week" name="week">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Internship Details</legend>
+
+                    <p>Select Domain:</p>
+
+                    <select name="domain" id="domain">
+                        <optgroup label="Development">
+                            <option value="web">Web Development</option>
+                            <option value="python">Python</option>
+                            <option value="java">Java</option>
+                        </optgroup>
+
+                        <optgroup label="Advanced Technologies">
+                            <option value="ai">Artificial Intelligence</option>
+                            <option value="data-science">Data Science</option>
+                        </optgroup>
+                    </select>
+
+                    <p>Mode of Internship:</p>
+
+                    <input type="radio" id="online" name="mode" value="online">
+                    <label for="online">Online</label>
+
+                    <input type="radio" id="offline" name="mode" value="offline">
+                    <label for="offline">Offline</label>
+
+                    <p>
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the terms and conditions.</label>
+                    </p>
+
+                    <p>
+                        <label for="resume">Upload Resume:</label>
+                        <input type="file" id="resume" name="resume">
+                    </p>
+
+                    <p>
+                        <label for="skill">Skill Level:</label>
+                        <input type="range" id="skill" name="skill" min="1" max="10">
+                    </p>
+
+                    <p>
+                        <label for="color">Choose a Colour:</label>
+                        <input type="color" id="color" name="color">
+                    </p>
+
+                    <input type="hidden" name="form_type" value="internship">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <p>
+                        <label for="message">Why do you want to join?</label><br>
+                        <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="college">College:</label>
+                        <input list="colleges" id="college" name="college">
+
+                        <datalist id="colleges">
+                            <option value="Engineering College">
+                            <option value="Science College">
+                            <option value="Other">
+                        </datalist>
+                    </p>
+
+                    <p>
+                        <label for="experience">Experience:</label>
+                        <meter id="experience" min="0" max="10" value="3"></meter>
+                    </p>
+
+                    <p>
+                        Application Progress:
+                        <progress value="50" max="100"></progress>
+                    </p>
+
+                    <p>
+                        <output>Complete the form before submitting.</output>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset">Reset Form</button>
+                    <button type="button">Other Button</button>
+                </p>
+
+                <p>
+                    <input type="image" src="../../assets/images.jpeg" alt="Submit" width="80">
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevTech IT Solution</p>
+    </footer>
+
+</body>
+</html>
