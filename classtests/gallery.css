@@ -1,0 +1,33 @@
+
+header{
+    margin: 1%;
+    padding: 1%;
+    border-radius: 10px;
+    border: solid;
+    background-color: rgb(187, 36, 5);
+}
+
+a{
+    color: aliceblue;
+}
+
+body{
+    background-image: url(/classtests/image.jpeg);
+    background-size: cover;
+    border: solid 3px rgb(0, 0, 0);
+    border-radius: 10px;
+    margin:1%;
+    padding:2%;
+}
+
+h1{
+    color: rgb(255, 234, 234);
+}
+
+h2{
+    color: rgb(255, 255, 255);
+}
+
+footer{
+    background-color: #fff;
+}
