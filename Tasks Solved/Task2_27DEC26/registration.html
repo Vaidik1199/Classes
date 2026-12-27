@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registration | DevTech IT Solution</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">D</span
+        ><span>DevTech IT Solution</span></a
+      >
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="services.html">Services</a
+        ><a href="internships.html">Internships</a
+        ><a class="current" href="registration.html">Register</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-intro compact-intro">
+        <h1>Take the first step.</h1>
+        <p>Share a few details and choose the program you are interested in.</p>
+      </section>
+      <section class="form-section">
+        <form class="form-card" action="#" method="get">
+          <div class="form-heading">
+            <h2>Your details</h2>
+            <p>Fields marked with * are required.</p>
+          </div>
+          <div class="form-grid">
+            <label
+              >Full name *<input
+                type="text"
+                name="name"
+                placeholder="Your name"
+                required /></label
+            ><label
+              >Email address *<input
+                type="email"
+                name="email"
+                placeholder="name@example.com"
+                required /></label
+            ><label
+              >Phone number<input
+                type="tel"
+                name="phone"
+                placeholder="Your phone number" /></label
+            ><label
+              >College / institute<input
+                type="text"
+                name="college"
+                placeholder="Institute name" /></label
+            ><label
+              >Education level *<select name="education" required>
+                <option value="">Choose one</option>
+                <option>Undergraduate</option>
+                <option>Postgraduate</option>
+                <option>Other</option>
+              </select></label
+            ><label
+              >Program of interest *<select name="program" required>
+                <option value="">Choose a program</option>
+                <option>Full Stack Development</option>
+                <option>Data Analytics</option>
+                <option>AI/ML Engineering</option>
+              </select></label
+            ><label class="full-field"
+              >A little about your interest<textarea
+                name="interest"
+                rows="4"
+                placeholder="What would you like to learn?"
+              ></textarea>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="button" type="submit">Submit registration</button
+            ><button class="button button-outline" type="reset">Reset</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="index.html"
+        ><span class="brand-mark">D</span
+        ><span>DevTech IT Solution</span></a
+      >
+      <p>Your Vision. Our Tech.</p>
+      <p>© 2026 DevTech IT Solution</p>
+    </footer>
+  </body>
+</html>
